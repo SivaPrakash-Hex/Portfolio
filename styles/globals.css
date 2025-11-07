@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-start: 15 15 32;
+  --bg-end: 5 5 10;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(60% 60% at 20% 10%, rgba(139,92,246,0.20) 0%, rgba(59,130,246,0.10) 40%, rgba(0,0,0,0) 70%),
+              radial-gradient(60% 60% at 80% 20%, rgba(20,184,166,0.18) 0%, rgba(59,130,246,0.08) 40%, rgba(0,0,0,0) 70%),
+              linear-gradient(to bottom, rgb(var(--bg-start)), rgb(var(--bg-end)));
+  color: rgb(229 231 235);
+}
+
+.dark body {
+  color: rgb(229 231 235);
+}
+
+.container-padding { padding-left: 1rem; padding-right: 1rem; }
+
+.glass {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #a78bfa 0%, #22d3ee 40%, #60a5fa 70%, #f472b6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section { padding-top: 4rem; padding-bottom: 4rem; }
+
+@media (min-width: 768px) { .section { padding-top: 6rem; padding-bottom: 6rem; } }

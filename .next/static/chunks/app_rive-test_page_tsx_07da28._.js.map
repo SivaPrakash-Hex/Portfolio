@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/app/rive-test/page.tsx"],"sourcesContent":["\"use client\";\nimport { useRive } from '@rive-app/react-canvas';\n\nexport default function RiveTestPage() {\n  const { RiveComponent } = useRive({\n    src: '/assets/lottie/cute/cat.riv',\n    autoplay: true,\n  });\n\n  return (\n    <div className=\"min-h-screen flex items-center justify-center bg-gray-100\">\n      <div className=\"w-80 h-80\">\n        <RiveComponent />\n      </div>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;;;;AAAA;;AAGe,SAAS;;IACtB,MAAM,EAAE,aAAa,EAAE,GAAG,CAAA,GAAA,oKAAA,CAAA,UAAO,AAAD,EAAE;QAChC,KAAK;QACL,UAAU;IACZ;IAEA,qBACE,6LAAC;QAAI,WAAU;kBACb,cAAA,6LAAC;YAAI,WAAU;sBACb,cAAA,6LAAC;;;;;;;;;;;;;;;AAIT;GAbwB;;QACI,oKAAA,CAAA,UAAO;;;KADX"}},
+    {"offset": {"line": 49, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

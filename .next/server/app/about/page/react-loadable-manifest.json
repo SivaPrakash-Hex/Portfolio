@@ -1,0 +1,46 @@
+{
+  "components/MascotManager.tsx -> ./LottieFox": {
+    "id": "components/MascotManager.tsx -> ./LottieFox",
+    "files": [
+      "static/chunks/node_modules_next_dist_bdd804._.js",
+      "static/chunks/node_modules_framer-motion_dist_es_f23ff9._.js",
+      "static/chunks/node_modules_lottie-web_build_player_lottie_78554e.js",
+      "static/chunks/node_modules_e2db35._.js",
+      "static/chunks/_22006d._.js",
+      "static/chunks/components_LottieFox_tsx_ac3505._.js"
+    ]
+  },
+  "app/layout.tsx -> @/components/MascotManager": {
+    "id": "app/layout.tsx -> @/components/MascotManager",
+    "files": [
+      "static/chunks/node_modules_8e42b3._.js",
+      "static/chunks/components_MascotManager_tsx_916eba._.js",
+      "static/chunks/components_LottieFox_tsx_f6926c._.js",
+      "static/chunks/components_MascotManager_tsx_719b5b._.js"
+    ]
+  },
+  "app/layout.tsx -> @/components/PuppyManager": {
+    "id": "app/layout.tsx -> @/components/PuppyManager",
+    "files": [
+      "static/chunks/components_PuppyManager_tsx_145e8c._.js",
+      "static/chunks/components_PuppyManager_tsx_aabfc3._.js"
+    ]
+  },
+  "components/PlanetManager.tsx -> ./Planet": {
+    "id": "components/PlanetManager.tsx -> ./Planet",
+    "files": [
+      "static/chunks/node_modules_ecc465._.js",
+      "static/chunks/components_Planet_tsx_6b147f._.js",
+      "static/chunks/components_Planet_tsx_6e3ef2._.js"
+    ]
+  },
+  "app/layout.tsx -> @/components/PlanetManager": {
+    "id": "app/layout.tsx -> @/components/PlanetManager",
+    "files": [
+      "static/chunks/node_modules_8e42b3._.js",
+      "static/chunks/components_PlanetManager_tsx_ab028b._.js",
+      "static/chunks/components_Planet_tsx_bc34a8._.js",
+      "static/chunks/components_PlanetManager_tsx_24b3e0._.js"
+    ]
+  }
+}

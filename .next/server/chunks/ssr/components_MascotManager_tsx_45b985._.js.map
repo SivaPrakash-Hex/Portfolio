@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/components/MascotManager.tsx"],"sourcesContent":["\"use client\"\n\nimport dynamic from 'next/dynamic'\n\nconst LottieFox = dynamic(() => import('./LottieFox'), { ssr: false })\n\nexport default function MascotManager() {\n  return (\n    <LottieFox positionClassName=\"fixed bottom-8 left-8 z-50\" />\n  )\n}\n"],"names":[],"mappings":";;;;;;AAAA;;;AAIA,MAAM,YAAY,CAAA,GAAA,+JAAA,CAAA,UAAO,AAAD,EAAE;;;;;;IAA+B,KAAK;;AAE/C,SAAS;IACtB,qBACE,wPAAC;QAAU,mBAAkB;;;;;;AAEjC"}},
+    {"offset": {"line": 31, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

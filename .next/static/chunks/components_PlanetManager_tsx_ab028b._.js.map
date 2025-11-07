@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["/turbopack/[project]/components/PlanetManager.tsx"],"sourcesContent":["\"use client\"\r\n\r\nimport dynamic from 'next/dynamic'\r\n\r\nconst Planet = dynamic(() => import('./Planet'), { ssr: false })\r\n\r\nexport default function PlanetManager() {\r\n  return (\r\n    <div className=\"fixed top-8 right-8 z-50\">\r\n      <Planet />\r\n    </div>\r\n  )\r\n}\r\n"],"names":[],"mappings":";;;;;;AAAA;;;AAIA,MAAM,SAAS,CAAA,GAAA,kKAAA,CAAA,UAAO,AAAD,EAAE;;;;;;IAA4B,KAAK;;KAAlD;AAES,SAAS;IACtB,qBACE,6LAAC;QAAI,WAAU;kBACb,cAAA,6LAAC;;;;;;;;;;AAGP;MANwB"}},
+    {"offset": {"line": 41, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

@@ -1,0 +1,27 @@
+{
+  "pages": {
+    "/login/page": [
+      "static/chunks/[root of the server]__f7fe6d._.css",
+      "static/chunks/node_modules_next_aa6edd._.js",
+      "static/chunks/node_modules_tailwind-merge_dist_bundle-mjs_mjs_b854ac._.js",
+      "static/chunks/node_modules_react-icons_fa_index_mjs_d2e2d7._.js",
+      "static/chunks/node_modules_react-icons_lib_74ccc9._.js",
+      "static/chunks/node_modules_framer-motion_dist_es_32e848._.js",
+      "static/chunks/node_modules_c59026._.js",
+      "static/chunks/_a474b1._.js",
+      "static/chunks/app_layout_tsx_b53565._.js",
+      "static/chunks/_f9af8e._.js",
+      "static/chunks/app_login_page_tsx_f10cb5._.js",
+      "static/chunks/node_modules_next_dist_compiled_react_a1d82d._.js",
+      "static/chunks/node_modules_next_dist_compiled_react-dom_cjs_react-dom_development_c9a189.js",
+      "static/chunks/node_modules_next_dist_compiled_react-dom_87a050._.js",
+      "static/chunks/node_modules_next_dist_compiled_e13b54._.js",
+      "static/chunks/node_modules_next_dist_client_8bb71d._.js",
+      "static/chunks/node_modules_next_dist_38ecb8._.js",
+      "static/chunks/node_modules_@swc_helpers_cjs_00636a._.js",
+      "static/chunks/[turbopack]_dev_client_hmr-client_ts_23f2be._.js",
+      "static/chunks/node_modules_next_dist_esm_build_templates_app-page_c8b707.js",
+      "static/chunks/node_modules_next_dist_esm_build_templates_app-page_03effa.js"
+    ]
+  }
+}
