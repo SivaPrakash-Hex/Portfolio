@@ -15,7 +15,7 @@ export default function HeroSection({ state = "idle" }: { state?: HeroState }) {
       <Particles />
 
       {/* Main copy */}
-            <div className="relative z-20 mx-auto max-w-4xl text-center text-white">
+      <div className="relative z-20 mx-auto max-w-4xl text-center text-white">
         <motion.h1
           className="text-4xl font-bold leading-tight md:text-6xl"
           initial={{ opacity: 0, y: 10 }}
@@ -62,6 +62,7 @@ export default function HeroSection({ state = "idle" }: { state?: HeroState }) {
             </Button>
           </Link>
         </motion.div>
+      </div>
 
       {/* Companions are managed by MascotManager */}
     </section>
