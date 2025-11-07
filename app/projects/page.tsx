@@ -2,32 +2,36 @@ import ProjectCard from "@/components/ProjectCard"
 
 const projects = [
   {
-    title: "AI Integrated Portfolio",
-    description: "A portfolio powered by AI to personalize content and interactions.",
-    tech: ["Next.js", "TypeScript", "OpenAI", "TailwindCSS"],
-    github: "https://github.com/",
-    demo: "https://example.com/"
-  },
-  {
-    title: "Travel Alarm App",
-    description: "Mobile-friendly app that triggers alarms when nearing destinations.",
-    tech: ["React", "Geolocation", "PWA"],
-    github: "https://github.com/",
-    demo: "https://example.com/"
-  },
-  {
     title: "Virtual Mouse using Hand Gestures",
-    description: "Control the cursor using hand gesture recognition.",
-    tech: ["Python", "OpenCV", "Mediapipe"],
-    github: "https://github.com/",
-    demo: "https://example.com/"
+    description: "Control your computer cursor with hand gestures using AI-powered computer vision technology. Features real-time hand tracking and gesture recognition.",
+    tech: ["Python", "OpenCV", "MediaPipe", "PyAutoGUI"],
+    image: "/projects/virtual-mouse.jpg",
+    github: "https://github.com/SivaPrakash-Hex/Virtual-Mouse",
+    demo: "https://youtu.be/watch?v=xyz"
   },
   {
-    title: "Salon Billing Software",
-    description: "A desktop app to manage billing and inventory.",
-    tech: ["Electron", "SQLite", "React"],
-    github: "https://github.com/",
-    demo: "https://example.com/"
+    title: "Crypto Market Tracker",
+    description: "Real-time cryptocurrency tracking application with price alerts, portfolio management, and market analysis tools.",
+    tech: ["React", "CoinGecko API", "TailwindCSS", "Chart.js"],
+    image: "/projects/crypto-tracker.jpg",
+    github: "https://github.com/SivaPrakash-Hex/crypto-tracker",
+    demo: "https://crypto-tracker-demo.vercel.app"
+  },
+  {
+    title: "Salon Management System",
+    description: "Complete salon management solution with billing, inventory tracking, appointment scheduling, and customer management.",
+    tech: ["Electron", "React", "SQLite", "TailwindCSS"],
+    image: "/projects/salon-billing.jpg",
+    github: "https://github.com/SivaPrakash-Hex/salon-management",
+    demo: "https://salon-management-demo.vercel.app"
+  },
+  {
+    title: "AI-Powered Portfolio",
+    description: "This portfolio website featuring interactive AI assistant, dynamic animations, and seamless user experience.",
+    tech: ["Next.js", "TypeScript", "Framer Motion", "TailwindCSS"],
+    image: "/projects/ai-portfolio.jpg",
+    github: "https://github.com/SivaPrakash-Hex/Portfolio",
+    demo: "https://sivaprakash-portfolio.vercel.app"
   },
 ]
 
